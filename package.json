@@ -1,0 +1,34 @@
+{
+  "name": "integracao-wehandle",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "check-types": "tsc --noEmit",
+    "test": "bun test --preload ./test/preload.ts --timeout 30000",
+    "test:preparar": "bun run test/preparar.ts",
+    "db-generate": "drizzle-kit generate",
+    "db-migrate": "bun run src/migrate.ts",
+    "audit": "bun audit",
+    "check": "bun run check-types && bun run test && bun audit"
+  },
+  "dependencies": {
+    "@elysiajs/swagger": "^1.3.1",
+    "drizzle-orm": "1.0.0-rc.4",
+    "elysia": "^1.4.30",
+    "pg": "^8.23.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "1.0.0-rc.4",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.4.0"
+  },
+  "packageManager": "bun@1.4.2"
+}

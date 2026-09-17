@@ -1,0 +1,1489 @@
+{
+  "version": "8",
+  "dialect": "postgres",
+  "id": "a6383dcb-8e6f-41ce-9e5e-13c5817e354e",
+  "prevIds": [
+    "00000000-0000-0000-0000-000000000000"
+  ],
+  "ddl": [
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_alocacao",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_alteracao",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_evento",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_fornecedor",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_funcionario",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "isRlsEnabled": false,
+      "name": "wehandle_servico",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(11)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_cd_cpf",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_cd_externo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_fg_alocado",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_dt_alocacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_dt_desalocacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(20)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_cd_identidade_fiscal",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_ds_fornecedor_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(20)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_cd_tomador_identidade_fiscal",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_ds_tomador_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "wha_dt_criacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "wha_dt_atualizacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wha_dt_ultimo_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "varchar(40)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_ds_entidade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_cd_chave",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "varchar(120)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_ds_campo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_ds_de",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "wht_ds_para",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "wht_fg_novo_registro",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "wht_dt_ocorrido",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(120)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_mensagem",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(120)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(120)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_evento_origem",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_empresa",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_dt_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whe_dt_recebido",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "whe_fg_conhecido",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "whe_fg_payload_valido",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(1000)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_problema_formato",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "jsonb",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_corpo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_dt_processado",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(1000)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_erro_processamento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "name": "whe_nr_tentativas",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(45)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_ds_ip_origem",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "type": "varchar(20)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_cd_identidade_fiscal",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(40)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_tipo_identidade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_cd_externo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_razao_social",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_nome_fantasia",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(40)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_status",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_cd_categoria",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_categoria_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "jsonb",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_endereco",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "jsonb",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_contatos",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "jsonb",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_ds_conformidade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_dt_conformidade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_fg_homologado",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_dt_homologacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whr_dt_criacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whr_dt_atualizacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whr_dt_ultimo_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "type": "varchar(11)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_cd_cpf",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_cd_externo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_ds_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_fg_bloqueado",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_ds_motivo_bloqueio",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_cd_unidade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_ds_unidade_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(20)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_cd_unidade_identidade_fiscal",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whf_dt_criacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whf_dt_atualizacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whf_dt_ultimo_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_cd_externo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_ds_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_dt_inicio",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_dt_previsao_termino",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_cd_tipo_atividade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_ds_tipo_atividade",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(20)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_cd_unidade_identidade_fiscal",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(255)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_ds_unidade_nome",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "jsonb",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_ds_gestores",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whs_dt_criacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "name": "whs_dt_atualizacao",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "varchar(64)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whe_cd_codigo",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "type": "timestamp(3) with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "whs_dt_ultimo_evento",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whf_cd_cpf",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "whs_cd_externo",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alocacao_par_unique",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whs_cd_externo",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alocacao_servico",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "wha_fg_alocado",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alocacao_alocado",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alocacao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "wht_ds_entidade",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        },
+        {
+          "value": "wht_cd_chave",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alteracao_entidade",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whe_cd_codigo",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alteracao_evento",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "wht_dt_ocorrido",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_alteracao_ocorrido",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_alteracao"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whe_cd_mensagem",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_evento_mensagem_unique",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whe_ds_evento",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_evento_evento",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whe_dt_recebido",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_evento_recebido",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whe_dt_recebido",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": "\"whe_dt_processado\" is null",
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_evento_pendentes",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_evento"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whr_ds_status",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_fornecedor_status",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whr_dt_atualizacao",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_fornecedor_atualizacao",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_fornecedor"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whf_fg_bloqueado",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_funcionario_bloqueado",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whf_dt_atualizacao",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_funcionario_atualizacao",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_funcionario"
+    },
+    {
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "whs_dt_atualizacao",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "concurrently": false,
+      "name": "idx_wehandle_servico_atualizacao",
+      "entityType": "indexes",
+      "schema": "public",
+      "table": "wehandle_servico"
+    },
+    {
+      "columns": [
+        "wha_cd_codigo"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_alocacao_pkey",
+      "schema": "public",
+      "table": "wehandle_alocacao",
+      "entityType": "pks"
+    },
+    {
+      "columns": [
+        "wht_cd_codigo"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_alteracao_pkey",
+      "schema": "public",
+      "table": "wehandle_alteracao",
+      "entityType": "pks"
+    },
+    {
+      "columns": [
+        "whe_cd_codigo"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_evento_pkey",
+      "schema": "public",
+      "table": "wehandle_evento",
+      "entityType": "pks"
+    },
+    {
+      "columns": [
+        "whr_cd_identidade_fiscal"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_fornecedor_pkey",
+      "schema": "public",
+      "table": "wehandle_fornecedor",
+      "entityType": "pks"
+    },
+    {
+      "columns": [
+        "whf_cd_cpf"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_funcionario_pkey",
+      "schema": "public",
+      "table": "wehandle_funcionario",
+      "entityType": "pks"
+    },
+    {
+      "columns": [
+        "whs_cd_externo"
+      ],
+      "nameExplicit": false,
+      "name": "wehandle_servico_pkey",
+      "schema": "public",
+      "table": "wehandle_servico",
+      "entityType": "pks"
+    }
+  ],
+  "renames": []
+}
