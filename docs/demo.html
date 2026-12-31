@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waguri WeHandle · Exemplos</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--rail:light-dark(#f8f8f8,#0e0e0e);--text:light-dark(#1b1b1b,#eee);--muted:light-dark(#626262,#aaa);--rule:light-dark(#e8e8e8,#333);--active:light-dark(#eaeaea,#252525)}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui;color:var(--text);background:var(--bg);display:grid;grid-template-columns:245px 1fr;min-height:100vh}
+aside{background:var(--rail);padding:24px 14px}header,footer,a{display:flex;align-items:center;gap:9px}
+header{padding:0 10px;letter-spacing:-.5px;font-size:18px;font-weight:600}img{width:26px}
+@media(prefers-color-scheme:dark){img{filter:invert(1)}}
+h2,small,footer,a{color:var(--muted);font-size:14px;font-weight:400}h2{margin:42px 12px 10px}
+button{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer}
+nav button{display:block;text-align:left;padding:10px 14px;border-radius:11px;width:100%;margin:3px 0;font-size:15px}
+button:hover,button[aria-pressed=true]{background:var(--active)}
+main{min-width:0;width:min(100%,820px);margin:auto;padding:42px 48px}
+h1{margin:0;font-size:28px;letter-spacing:-1px;font-weight:550}
+section{border:1px solid var(--rule);border-radius:18px;margin:24px 0;overflow:hidden}
+article{padding:22px}p{margin:6px 0 0;color:var(--muted)}strong{font-weight:550;font-size:18px}
+code{display:block;background:var(--rail);padding:15px 22px;border-block:1px solid var(--rule);overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:20px 22px;font:15px/1.55 monospace}
+footer{justify-content:space-between;flex-wrap:wrap;font-size:13px}footer button{background:var(--active);padding:9px 16px;border-radius:30px;color:var(--text)}a{text-decoration:none;font-size:12px}a:hover{text-decoration:underline}
+@media(max-width:760px){body{display:block}aside,main{padding:20px}h2{margin:20px 0 6px}nav{display:flex;gap:5px;flex-wrap:wrap}nav button{width:auto;font-size:13px;padding:8px}h1{font-size:23px}pre,code{font-size:13px}article,pre,code{padding:15px}}
+</style>
+<aside>
+<header><img src="images/waguri.svg" alt="">Waguri WeHandle</header>
+<h2>Casos de uso</h2><nav aria-label="Casos de uso"></nav>
+</aside>
+<main>
+<h1>Histórico de acesso</h1>
+<small>Simulação local com dados fictícios</small>
+<section aria-live="polite">
+<article><strong></strong><p></p></article>
+<code></code><pre></pre>
+</section>
+<footer><button id="download">Baixar exemplo JSON</button>
+<a href="https://waguri.dev/" target="_blank" rel="noopener noreferrer">Desenvolvido por waguri.dev</a></footer>
+</main>
+<script>
+const cases = [
+  [
+    "Desbloqueio",
+    "Acesso liberado",
+    "O bloqueio foi retirado e o motivo anterior foi limpo.",
+    "GET /api/wehandle/historico/funcionario/:cpf",
+    {
+      "itens": [
+        {
+          "campo": "bloqueado",
+          "de": "true",
+          "para": "false",
+          "novoRegistro": false
+        },
+        {
+          "campo": "motivoBloqueio",
+          "de": "Treinamento pendente",
+          "para": null,
+          "novoRegistro": false
+        }
+      ]
+    }
+  ],
+  [
+    "Bloqueio",
+    "Acesso suspenso",
+    "A equipe pode consultar o motivo antes de liberar a entrada.",
+    "GET /api/wehandle/historico/funcionario/:cpf",
+    {
+      "itens": [
+        {
+          "campo": "bloqueado",
+          "de": "false",
+          "para": "true",
+          "novoRegistro": false
+        },
+        {
+          "campo": "motivoBloqueio",
+          "de": null,
+          "para": "Treinamento pendente",
+          "novoRegistro": false
+        }
+      ]
+    }
+  ],
+  [
+    "Evento repetido",
+    "Sem alteração",
+    "O segundo evento repetiu o estado atual. Nenhuma mudança adicional foi registrada.",
+    "GET /api/wehandle/historico/funcionario/:cpf",
+    {
+      "itens": []
+    }
+  ]
+];
+const find = selector => document.querySelector(selector);
+function select(index) {
+  const [,title,summary,route,data] = cases[index];
+  find('strong').textContent = title;
+  find('p').textContent = summary;
+  find('code').textContent = route;
+  find('pre').textContent = JSON.stringify(data,null,2);
+  document.querySelectorAll('nav button').forEach((button,i) => button.setAttribute('aria-pressed', i === index));
+}
+cases.forEach(([label],index) => {
+  const button = document.createElement('button');
+  button.textContent = label;
+  button.onclick = () => select(index);
+  find('nav').append(button);
+});
+find('#download').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([find('pre').textContent], { type:'application/json' }));
+  a.download = 'waguri-WeHandle.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+select(0);
+</script>
+</html>
