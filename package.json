@@ -15,11 +15,11 @@
     "check": "bun run check-types && bun run test && bun audit"
   },
   "dependencies": {
-    "@elysiajs/swagger": "^1.3.1",
+    "@elysiajs/openapi": "^1.4.17",
     "drizzle-orm": "1.0.0-rc.4",
     "elysia": "^1.4.30",
     "pg": "^8.23.0",
-    "zod": "^4.6.5"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/bun": "^1.3.14",

@@ -1,7 +1,7 @@
 import { Elysia, t } from "elysia";
 
 import { version as VERSAO } from "../package.json";
-import { swagger } from "@elysiajs/swagger";
+import { openapi } from "@elysiajs/openapi";
 
 import { env } from "./env.ts";
 import {
@@ -46,7 +46,7 @@ export function criarApp() {
       // A documentação sai do schema declarado em cada rota: rota sem schema
       // aparece sem parâmetro nenhum. O mesmo schema valida a entrada.
       .use(
-        swagger({
+        openapi({
           path: "/docs",
           documentation: {
             info: {
