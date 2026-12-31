@@ -16,7 +16,7 @@ const esquema = z.object({
       message: "DATABASE_URL deve começar com postgresql://.",
     }),
 
-  SERVER_HOST: z.string().default("0.0.0.0"),
+  SERVER_HOST: z.string().default("127.0.0.1"),
   SERVER_PORT: z.coerce.number().int().positive().default(9200),
 
   /**
