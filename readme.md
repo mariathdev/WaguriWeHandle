@@ -15,6 +15,15 @@ Uma pessoa termina o treinamento e recebe autorização de entrada. O histórico
 
 [![Desbloqueio e remoção do motivo anterior com dados simulados](docs/screenshots/example.png)](docs/screenshots/example.png)
 
+<details>
+<summary>Uma integração sem dados reais</summary>
+
+Confira os campos aceitos nos eventos simulados e como o serviço reage ao volume de chamadas.
+
+[Contrato dos eventos](src/wehandle/contrato.test.ts) · [Controle de chamadas](test/limitador.test.ts)
+
+</details>
+
 ## Demonstração
 
 ```sh
@@ -57,4 +66,4 @@ O script inicia um PostgreSQL 17 temporário em uma porta local aleatória, apli
 
 Este projeto independente usa o nome WeHandle para identificar o formato demonstrado. Não inclui credenciais, endereços de clientes ou instruções de implantação de uma instalação específica.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="docs/brand/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
