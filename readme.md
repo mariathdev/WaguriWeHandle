@@ -2,7 +2,7 @@
   <img src="docs/images/banner.svg" width="100%" alt="Waguri WeHandle">
 </h1>
 
-<p align="center"><strong>Uma demonstração local de como eventos viram um histórico de acesso.</strong></p>
+<p align="center"><strong>Veja como os eventos da WeHandle formam um histórico de acesso em uma demonstração local.</strong></p>
 
 <p align="center">
   <a href="#demonstração">Demonstração</a> ·
@@ -11,7 +11,7 @@
   <a href="#arquitetura">Arquitetura</a>
 </p>
 
-Uma pessoa termina o treinamento e recebe autorização de entrada. O histórico mostra quando o acesso mudou e por que o bloqueio anterior deixou de valer. Um evento repetido não cria outra mudança.
+Depois de concluir o treinamento, uma pessoa recebe autorização para entrar. O histórico mostra quando o acesso mudou e por que o bloqueio deixou de valer. Se o mesmo evento chegar de novo, o histórico permanece igual.
 
 [![Desbloqueio e remoção do motivo anterior com dados simulados](docs/screenshots/example.png)](docs/screenshots/example.png)
 
@@ -31,9 +31,9 @@ git clone https://github.com/mariathdev/WaguriWeHandle.git
 cd WaguriWeHandle
 ```
 
-Abra [docs/demo.html](docs/demo.html) no navegador para comparar os três cenários e baixar os exemplos em JSON. Essa página funciona sem banco, conta ou conexão com a WeHandle.
+Abra [docs/demo.html](docs/demo.html) no navegador para comparar três cenários e baixar os exemplos em JSON. A página funciona sem banco de dados, conta ou conexão com a WeHandle.
 
-[Ver no celular](docs/screenshots/mobile.png) · [Consultar os seis eventos sintéticos](src/wehandle/exemplos.ts)
+[Ver no celular](docs/screenshots/mobile.png) · [Consultar os seis eventos de exemplo](src/wehandle/exemplos.ts)
 
 ## Eventos
 
@@ -46,11 +46,11 @@ Abra [docs/demo.html](docs/demo.html) no navegador para comparar os três cenár
 | Conformidade | A leitura normaliza a chave acentuada do grupo de segurança. |
 | Homologação | O evento registra uma aprovação fictícia. |
 
-Nomes, contatos, documentos, identificadores e datas foram criados para os testes. A demonstração preserva formatos de eventos para exercitar o código. Use apenas os dados de exemplo.
+Todos os dados dos testes são fictícios, inclusive nomes, contatos, documentos, identificadores e datas. Os exemplos preservam o formato dos eventos. Use apenas esses dados na demonstração.
 
 ## Testes
 
-Com Bun 1.4.2, Bash e Docker, execute na raiz do projeto.
+Instale o Bun 1.4.2, o Bash e o Docker. Na raiz do projeto, execute os comandos abaixo.
 
 ```sh
 bun install --frozen-lockfile
@@ -58,7 +58,7 @@ bun run check-types
 bash demo.sh
 ```
 
-O script inicia um PostgreSQL 17 temporário em uma porta local aleatória, aplica as migrações e executa os testes. O token é gerado na própria execução. A suíte apaga as tabelas de teste entre cenários e o script remove o contêiner ao sair. Não use um banco compartilhado.
+O script inicia uma instância temporária do PostgreSQL 17 em uma porta local aleatória, gera um token, aplica as migrações e executa os testes. A suíte apaga as tabelas de teste entre os cenários. Ao terminar, o script remove o contêiner. **Não use um banco compartilhado.**
 
 ## Arquitetura
 
